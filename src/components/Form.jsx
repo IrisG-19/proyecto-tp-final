@@ -1,4 +1,5 @@
 import { useState } from "react";
+import '@fortawesome/fontawesome-free/css/all.min.css'; 
 
 function Form({ agregarTarea }) {
   const [texto, setTexto] = useState("");
@@ -18,26 +19,21 @@ function Form({ agregarTarea }) {
   };
 
   return (
-    <form onSubmit={manejarSubmit} className="mb-4">
+    <form className="box" onSubmit={manejarSubmit}>
       <div className="field has-addons">
         <div className="control is-expanded">
-          <input
-            className="input"
-            type="text"
-            placeholder="Nueva tarea"
-            value={texto}
-            onChange={(e) => setTexto(e.target.value)}
-          />
-        </div>
-        <div className="control">
-          <button className="button is-primary">Agregar</button>
-        </div>
-      </div>
+           <input
+            className="input is-medium" type="text" placeholder="Escribe una tarea" value={texto} onChange={(e) => setTexto(e.target.value)} />
+              </div>
+              <div className="control">
+              <button className="button is-primary is-medium"><i className="fas fa-plus"></i> Agregar</button>
+            </div>
+          </div>
 
-      {error && <p className="has-text-danger">{error}</p>}
+          {error && <p className="help is-danger mt-2">{error}</p>}
     </form>
   );
 }
-
 export default Form;
+         
 

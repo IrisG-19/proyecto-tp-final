@@ -11,25 +11,25 @@ function Todo({ tarea, onToggle, onDelete, onEdit }) {
   };
 
   return (
-    <div className="box">
-      <div className="level">
+    <div className="box" style={{ borderRadius: '8px', marginBottom: '10px' }}>
+      <div className="level is-mobile">
         <div className="level-left">
           <input
             type="checkbox"
             checked={tarea.completada}
-            onChange={() => onToggle(tarea.id)}
+            onChange={() => onToggle(tarea.id)} style={{ width: "18px", height: "18px" }}
           />
           {editando ? (
             <input
               className="input ml-2"
               value={texto}
-              onChange={(e) => setTexto(e.target.value)}
+              onChange={(e) => setTexto(e.target.value)} style={{ borderRadius: "6px", border: "1px solid #a3d9a5", maxWidth: "300px" }}
             />
           ) : (
             <span
               className="ml-2"
               style={{
-                textDecoration: tarea.completada ? "line-through" : "none",
+                textDecoration: tarea.completada ? "line-through" : "none", color: tarea.completada ? "#7a7a7a" : "#000",
               }}
             >
               {tarea.texto}
@@ -40,14 +40,14 @@ function Todo({ tarea, onToggle, onDelete, onEdit }) {
         <div className="level-right">
           {editando ? (
             <button
-              className="button is-small is-success mr-2"
+              className="button is-small is-success mr-2" style={{ borderRadius: "6px" }}
               onClick={guardarEdicion}
             >
               Guardar
             </button>
           ) : (
             <button
-              className="button is-small is-warning mr-2"
+              className="button is-small is-warning mr-2" style={{ borderRadius: "6px" }}
               onClick={() => setEditando(true)}
             >
               Editar
@@ -55,7 +55,7 @@ function Todo({ tarea, onToggle, onDelete, onEdit }) {
           )}
 
           <button
-            className="button is-small is-danger"
+            className="button is-small is-danger" style={{ borderRadius: "6px" }}
             onClick={() => onDelete(tarea.id)}
           >
             Eliminar

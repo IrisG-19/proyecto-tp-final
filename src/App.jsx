@@ -56,7 +56,7 @@ function App() {
   });
 
   return (
-    <section className="section is-flex is-justify-content-center is-align-items-center" style={{ minHeight: "100vh", paddingLeft:"800px" }}>
+    <section className="section is-flex is-justify-content-center is-align-items-center" style={{ minHeight: "100vh", paddingLeft:"500px" }}>
       <div className="container has-text-centered" style={{ maxWidth: "500px" }}>
         <h1 className="title has-text-centered">Gestor de Tareas</h1>
 
