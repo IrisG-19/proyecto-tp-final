@@ -24,9 +24,3 @@ App.jsx
 ├─ Form.jsx ➕
 ├─ TodoList.jsx 📋
 └─ Todo.jsx ✏️✔️🗑
-
-markdown
-Copiar código
-
-🔗 **Deploy**
-Proyecto listo para subir a **Vercel** o **Netlify**.
